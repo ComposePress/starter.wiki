@@ -1,0 +1,1 @@
+Please see the sections on the right for each component and its purpose.
