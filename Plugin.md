@@ -1,4 +1,4 @@
-The plugin class, `PluginAbstract` is your main class file. is is what is returned by your singleton function (child class of `PluginAbstract`)
+The plugin class, `Plugin` is your main class file. is is what is returned by your singleton function (child class of `Plugin`)
 
 
 This class has the following constants:
