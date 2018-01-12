@@ -1,4 +1,4 @@
-The BaseObject is the low-level class enabling magic method data access. It allows accessing globals and private properties with getters as a normal instance property.
+The `BaseObject` is the low-level class enabling magic method data access. It allows accessing globals and private properties with getters as a normal instance property.
 
 You can fetch a property if:
 
