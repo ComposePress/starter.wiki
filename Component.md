@@ -10,3 +10,4 @@ A Component will have a parent and always direct access to the main plugin objec
 
 If any of these fail and the plugin tries to access `plugin`/`get_plugin`, an exception may be thrown.
 
+The `Component` is actually a trait as well. `Abstracts\Component` is a dummy base class implementing `ComponentInterface` for convenience. Anything using `Traits\Component` however can be a `building block` and access the parent set as well as the plugin instance. 
