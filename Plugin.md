@@ -15,15 +15,15 @@ The class has the following methods:
 
 ### activate
 
-This is ran on plugin activation
+This is run on plugin activation
 
 ### deactivate
 
-This is ran on plugin deactivation
+This is run on plugin deactivation
 
 ### uninstall
 
-This is ran on plugin deletion
+This is run on plugin deletion
 
 ### get_plugin_file
 
