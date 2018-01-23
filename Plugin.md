@@ -48,3 +48,7 @@ This is a getter than returns a code friendly version of the plugin slug, replac
 ### get_plugin_info
 
 This method can either return all plugin info via `get_plugin_data` or just 1 field
+
+### get_asset_url
+
+This method can take an absolute path or a path relative to the plugin folder. it will use WP `plugin_url` and can be used for asset enqueues as well as other purposes.
